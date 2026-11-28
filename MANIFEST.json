@@ -28412,6 +28412,27 @@
    "tar_gap_bytes": 0,
    "tar_gaps": 0,
    "v": 5
+  },
+  "2026-11-27": {
+   "airports_rev": "d864bb45",
+   "allowlist": true,
+   "asset_id": 804820950,
+   "asset_updated": "2026-11-28T14:20:09Z",
+   "bad_meta": 0,
+   "errors": 0,
+   "legs": 73983,
+   "oversize": 0,
+   "scanned": 51382,
+   "schema": 2,
+   "sha256": {
+    "flights-2026-11-27.jsonl.gz": "3ee0294d6a26b5f00eec00270ac411bf1566ce699d9c0903e657788850bf1302",
+    "paths-2026-11-27.jsonl.gz": "7f6c058e63073fdd440f77ae67ef6026898225d24f65bbfa34e43ea1aff7d4c0"
+   },
+   "source": "v2026.11.27-planes-readsb-prod-0",
+   "sus_legs": 878,
+   "tar_gap_bytes": 0,
+   "tar_gaps": 0,
+   "v": 5
   }
  }
 }
