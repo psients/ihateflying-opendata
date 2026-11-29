@@ -1,0 +1,36 @@
+{
+ "airframes": [
+  "71bf19",
+  "a95a2b",
+  "e495b3",
+  "a5b1a8",
+  "a9618a"
+ ],
+ "date": "2026-11-29",
+ "flightnums": [
+  [
+   "DL2325",
+   "ATL"
+  ],
+  [
+   "UA1418",
+   "DEN"
+  ],
+  [
+   "WN2852",
+   "PIT"
+  ]
+ ],
+ "results": null,
+ "routes": [
+  [
+   "CRL-ORK",
+   "2026S"
+  ],
+  [
+   "VIE-AUH",
+   "2026S"
+  ]
+ ],
+ "seed": "486a2767b5213db5"
+}
