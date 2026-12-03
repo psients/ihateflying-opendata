@@ -20,10 +20,12 @@ breaks it once 4+ days old. Changing any counting constant in verify.py
 or aggregate.py is an owner-visible commit and RESTARTS the streak.
 Exit needs 30, with every RED explained.
 
-**Current streak: 21 of 30 clean day(s).** Clock started: 2026-11-07. Streak floor: 2026-11-10. Extractor v5. Unexplained reds: 0. Excused reds: 0.
+**Current streak: 23 of 30 clean day(s).** Clock started: 2026-11-07. Streak floor: 2026-11-10. Extractor v5. Unexplained reds: 0. Excused reds: 0.
 
 | day | mode | verdict | legs | tk | sus | deps | problems | warnings | explanation |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 | daily | clean | 73803 | 0.67 | 0.011 | 49050 | - | - | - |
+| 2026-12-01 | daily | clean | 75421 | 0.67 | 0.008 | 50287 | - | - | - |
 | 2026-11-30 | daily | clean | 82601 | 0.68 | 0.006 | 55955 | - | W13 new large excluded prefixes: ['NDU'] | - |
 | 2026-11-29 | daily | clean | 82867 | 0.68 | 0.009 | 55627 | - | - | - |
 | 2026-11-28 | daily | clean | 77595 | 0.67 | 0.011 | 51530 | - | - | - |

@@ -28496,6 +28496,48 @@
    "tar_gap_bytes": 0,
    "tar_gaps": 0,
    "v": 5
+  },
+  "2026-12-01": {
+   "airports_rev": "d864bb45",
+   "allowlist": true,
+   "asset_id": 825641829,
+   "asset_updated": "2026-12-03T05:13:12Z",
+   "bad_meta": 0,
+   "errors": 0,
+   "legs": 75421,
+   "oversize": 0,
+   "scanned": 61066,
+   "schema": 2,
+   "sha256": {
+    "flights-2026-12-01.jsonl.gz": "af0ccd6e6d558b73f19f9f502db106f5782380abee79c23ad2408658d821ab9c",
+    "paths-2026-12-01.jsonl.gz": "5536095736c85856d964ad3a6f91ded1906d41ee0e415e67e480f687694c2eae"
+   },
+   "source": "v2026.12.01-planes-readsb-prod-0",
+   "sus_legs": 571,
+   "tar_gap_bytes": 0,
+   "tar_gaps": 0,
+   "v": 5
+  },
+  "2026-12-02": {
+   "airports_rev": "d864bb45",
+   "allowlist": true,
+   "asset_id": 825649178,
+   "asset_updated": "2026-12-03T05:15:43Z",
+   "bad_meta": 0,
+   "errors": 0,
+   "legs": 73803,
+   "oversize": 0,
+   "scanned": 64623,
+   "schema": 2,
+   "sha256": {
+    "flights-2026-12-02.jsonl.gz": "a11e82fe46bd2cf86f9b0d9c048922b9ec3f0c3806dc4c61cae495ce3b6b419c",
+    "paths-2026-12-02.jsonl.gz": "0a84b448568ed6de682f8a323236506c41d528788e13ab226fbdc36cd4bf6be3"
+   },
+   "source": "v2026.12.02-planes-readsb-prod-0",
+   "sus_legs": 801,
+   "tar_gap_bytes": 0,
+   "tar_gaps": 0,
+   "v": 5
   }
  }
 }
