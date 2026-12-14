@@ -1,0 +1,36 @@
+{
+ "airframes": [
+  "39e691",
+  "7800ab",
+  "780195",
+  "800d8c",
+  "ab3d40"
+ ],
+ "date": "2026-12-14",
+ "flightnums": [
+  [
+   "DL1451",
+   "PHX"
+  ],
+  [
+   "CX567",
+   "KIX"
+  ],
+  [
+   "UA1603",
+   "LAS"
+  ]
+ ],
+ "results": null,
+ "routes": [
+  [
+   "LHR-ARN",
+   "2023W"
+  ],
+  [
+   "CUN-KTW",
+   "2023W"
+  ]
+ ],
+ "seed": "fecdbf36ea11b661"
+}
