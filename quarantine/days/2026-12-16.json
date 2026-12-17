@@ -1,0 +1,20 @@
+{
+ "day": "2026-12-16",
+ "explanation": null,
+ "extractor_v": 5,
+ "mode": "daily",
+ "problems": [],
+ "stats": {
+  "chain": 0.993,
+  "deps": 50687,
+  "deps_legs": 0.67,
+  "ld": 0.66,
+  "legs": 76047,
+  "ratio": 1.19,
+  "sus": 0.009,
+  "tk": 0.67
+ },
+ "verdict": "clean",
+ "verified_at": "2026-12-17T11:49:26+00:00",
+ "warnings": []
+}
