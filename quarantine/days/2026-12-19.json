@@ -1,0 +1,22 @@
+{
+ "day": "2026-12-19",
+ "explanation": null,
+ "extractor_v": 5,
+ "mode": "daily",
+ "problems": [],
+ "stats": {
+  "chain": 0.991,
+  "deps": 54134,
+  "deps_legs": 0.66,
+  "ld": 0.66,
+  "legs": 82012,
+  "ratio": 1.38,
+  "sus": 0.01,
+  "tk": 0.67
+ },
+ "verdict": "clean",
+ "verified_at": "2026-12-20T10:58:57+00:00",
+ "warnings": [
+  "W15 anchor carriers with zero departures: ['AAR']"
+ ]
+}
