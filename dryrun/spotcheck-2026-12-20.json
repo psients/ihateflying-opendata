@@ -1,0 +1,36 @@
+{
+ "airframes": [
+  "781e81",
+  "a87b8a",
+  "ab3edd",
+  "781498",
+  "a93007"
+ ],
+ "date": "2026-12-20",
+ "flightnums": [
+  [
+   "AA1748",
+   "CLT"
+  ],
+  [
+   "AC7248",
+   "MTY"
+  ],
+  [
+   "AA2294",
+   "CLT"
+  ]
+ ],
+ "results": null,
+ "routes": [
+  [
+   "RFD-PIE",
+   "2024S"
+  ],
+  [
+   "DUB-KRK",
+   "2025W"
+  ]
+ ],
+ "seed": "4429d502bda897c4"
+}
