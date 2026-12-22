@@ -21,7 +21,69 @@
    "CLT"
   ]
  ],
- "results": null,
+ "results": {
+  "airframes": {
+   "781498": {
+    "floor": "104/yr peak: China coverage hole; seen only at BKK/SZX edges",
+    "identity": "B-300Y, Spring Airlines A320-214SL MSN 8313 delivered 2018-06-13 (a ceo - the auditor's 'possibly neo' guess was wrong; the pipeline's A320 typecode was right): two-way confirmation, planespotters photo API keyed by hex 781498 returns a B-300Y photo, plus hexdb and airfleets",
+    "verdict": "pass"
+   },
+   "781e81": {
+    "floor": "79/yr peak: China coverage hole; seen only at PKX/GMP edges",
+    "identity": "B-32CS, China Southern A321neo MSN 11053 delivered 2022-12-23: airfleets lists Mode-S 781E81 explicitly, planespotters photo API and hexdb concur (three sources); airfleets even logs CZ8010 DAC->PKX 2025-02-22, matching our PKX edge sightings",
+    "verdict": "pass"
+   },
+   "a87b8a": {
+    "floor": "2,168 (2026) on 25-minute PHL/CLT feeder hops; zero observed in all of 2024 (parked, see identity); US ERJ family median 1,593/yr (E75S) is the nearest published norm",
+    "identity": "N646AE, Piedmont (American Eagle) ERJ-145LR MSN 145213 built 2000: airport-data + tailnumberlookup + tallyaero (all citing FAA) give Mode-S A87B8A; site register agrees on owner American Airlines Inc. Airfleets: STORED 11/2023 (our last 2023 leg: 2023-11-13 - matches to the month, photographed at Marana storage field) to 09/2025; our 2025 restart is 2025-06-30, earlier than the database's 'active' stamp - status sites lag a return to service; 3.6 deps/day across the restart window is normal feeder work",
+    "verdict": "pass (storage window matches the observed 2024 silence)"
+   },
+   "a93007": {
+    "floor": "742 departures 2026-06-18..12-20 = 1,440/yr pace, regional CRJ700 feeder work; zero observations before June 2026 in a dataset back to Feb 2023 (storage return, see identity)",
+    "identity": "N691SK, SkyWest CRJ700 MSN 10265: verified under round 2026-12-14 (the tail appears in both rounds' independent seeds); identity confirmed, return-to-service date unverified at tail level",
+    "verdict": "pass; return-to-service date unverified at tail level"
+   },
+   "ab3edd": {
+    "floor": "FAA cycle reports, exact: 1,841 cycles 2024-08-28..2025-12-19, floor 1,546 (84% observed); 1,136 cycles ..2026-10-12, floor 984 (87%); floor below exact in both windows",
+    "identity": "N82333, Embraer 175 operated by Mesa (ASH callsigns) as United Express; site register agrees (owner United Airlines Inc). Register and FAA type it E75S, the transponder broadcasts E75L: both are the ERJ-170-200, short- vs long-wing designators - not an identity conflict",
+    "verdict": "pass (exact)"
+   }
+  },
+  "checked_at": "2026-12-22",
+  "evidence": "dryrun/spotcheck-detail-2026-12-20.json, dryrun/spotcheck-2026-12-20-routes/. selection frozen with its weekly dry-run; results run late, on 2026-12-22, during the exit audit (the selections were committed on time, so the sample could not be cherry-picked; the lateness is disclosed in the exit report)",
+  "findings": [
+   "CARGO ON FLIGHT-NUMBER PAGES (the audit's main finding): AC7248 proves that a cargo flight under a passenger carrier's own callsign (ACA = Air Canada AND Air Canada Cargo) flows through the prefix map onto a flight-number page. Round 11-09 judged this gate unnecessary ('SCX is not in the flight-number map, so no unbookable numbers appear') - that reasoning is now falsified: AC IS in the map and AC7248 IS unbookable. B2 site integration must gate flight numbers through freighter detection (registry cargo rules at the airframe level, or a freighter-type/fleet-size heuristic), not only airframes and exemplars.",
+   "E75S vs E75L: FAA registers United Express E175s as E75S while transponders broadcast E75L; any B2 type-join must treat the E75 family as one, or per-plane joins will silently miss."
+  ],
+  "flightnums": {
+   "AA1748 CLT": {
+    "independent": "FlightAware: AA1748 CLT->RSW, 737-800, scheduled dep 12:37 EST = 17:37 UTC, with past flights 2026-11-19..25 - INSIDE our observation window; Kayak's nonstop route page agrees",
+    "observed": "AAL1748 CLT->RSW on 9 of 9, 17-18 UTC hours, 737-800 on 9, 9 different aircraft",
+    "verdict": "pass (exact)"
+   },
+   "AA2294 CLT": {
+    "independent": "PlaneFinder history: AA2294 CLT->SFO legs Jan and Nov 2025; American is the only CLT-SFO nonstop carrier and the route's published equipment is the A321 family",
+    "observed": "AAL2294 CLT->SFO on 29 of 29, 1-2 UTC hours on 26, A321/A321neo on 29, 24 different aircraft",
+    "verdict": "pass"
+   },
+   "AC7248 MTY": {
+    "independent": "flightmapper.net full schedule: AC7248 is an Air Canada Cargo Boeing 767-300F - every listing says 'This is a Scheduled Cargo flight' - on a YYZ 23:30 -> NLU 03:40+1 -> DFW rotation into Mar 2026; Air Cargo News (2023): AC Cargo moved its Mexico City 767Fs to NLU from Jul 2023. Our observed MTY->NLU origin fits an earlier-season or tag leg of the same cargo rotation",
+    "observed": "ACA7248 into NLU on 12 of 16 (4 unobserved dest), 3-4 UTC hours, 767-300 on 16 of 16, only 5 airframes - a dedicated freighter sub-fleet signature",
+    "verdict": "FINDING, not a counting error: the flight is real and correctly measured, but it is a freighter - a passenger-shaped flight-number page nobody can book. See findings"
+   }
+  },
+  "routes": {
+   "DUB-KRK 2025W": {
+    "detail": "10 candidate tracks 1848-1885 km = 1.02-1.04x the 1820 km great circle; coverage 1.00-1.00; flown on 10 distinct days 2026-03-17..2026-03-28; medoid 2026-03-26-4cae54-1774544853 sits 13 km mean from the others (max in set 22 km). Ryanair sells the nonstop on its own pages (~daily)",
+    "verdict": "pass"
+   },
+   "RFD-PIE 2024S": {
+    "detail": "8 candidate tracks 1750-1790 km = 1.03-1.06x the 1691 km great circle; coverage 1.00-1.00; flown on 8 distinct days 2024-08-10..2024-10-22; medoid 2024-09-14-a2602c-1726275959 sits 17 km mean from the others (max in set 26 km). Allegiant has flown Rockford-St Petersburg continuously since 2006 and still lists it; summer-2024 flights not positively documented in reachable sources, but candidates span Aug-Oct 2024 at coverage 1.0 and no suspension was found",
+    "verdict": "pass"
+   }
+  },
+  "summary": "5/5 airframes pass (1 exact via FAA cycle reports; N646AE's storage window matches its observed 2024 silence to the month), 2/3 flight numbers pass with AA1748 exact in-window; AC7248 is the audit's main finding: a real, correctly-counted flight that must never render as bookable. 2/2 routes pass."
+ },
  "routes": [
   [
    "RFD-PIE",

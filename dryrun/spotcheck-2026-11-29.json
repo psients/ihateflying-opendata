@@ -21,7 +21,68 @@
    "PIT"
   ]
  ],
- "results": null,
+ "results": {
+  "airframes": {
+   "71bf19": {
+    "floor": "570/yr peak (2026) against the US 737-900 median 1,173/yr: below; Korean domestic shuttle (GMP/PUS/CJJ/TAE) with decent coverage",
+    "identity": "HL7719, Jin Air 737-900: site register agrees (reg, type, operator); adsb majority registration HL7719 on all 5,666 legs, JNA callsigns, Korean domestic shuttle (GMP/PUS/CJJ/TAE)",
+    "verdict": "pass"
+   },
+   "a5b1a8": {
+    "floor": "FAA cycle reports, exact: 920 cycles 2024-11-20..2025-08-21, floor 824 (90% observed); 1,127 cycles ..2026-08-27, floor 988 (88%); floor below exact in both windows; last seen 2026-10-05",
+    "identity": "N466UA, United A320: site register (FAA releasable) agrees; UAL on all 4,573 legs; stops 2026-10-05, consistent with United's A320 retirements",
+    "verdict": "pass (exact)"
+   },
+   "a95a2b": {
+    "floor": "1,207 (2025) against the US 737-700 median 1,945/yr: below; FAA lifetime 29,011 cycles at 2024-03-28 fits a high-time ex-mainline 737-700; stops 2026-04-07",
+    "identity": "N701VL, Avelo 737-7H4 (ex-Southwest build): Planespotters public photo API resolves hex A95A2B to N701VL, independent of the ADSBX db lineage; not in site register (Avelo untracked). Avelo closed its Burbank base late 2025 and flew its last scheduled 737-700 service 2026-02-24 (AeroRoutes); observed wind-down matches: BUR top base, 1,207 deps 2025, 204 in 2026, last seen 2026-04-07",
+    "verdict": "pass"
+   },
+   "a9618a": {
+    "floor": "FAA cycle reports, exact: 1,543 cycles 2024-11-23..2025-12-23, floor 1,359 (88% observed); 1,408 cycles ..2026-11-19, floor 1,283 (91%); floor below exact in both windows",
+    "identity": "N703UW, American A319 built 1998 (ex-US Airways, MSN 904): Planespotters photo API resolves hex A9618A to N703UW; the FAA cycle report dated 2026-11-19 independently proves 2026 activity",
+    "verdict": "pass (exact)"
+   },
+   "e495b3": {
+    "floor": "699/yr peak against the US A321neo median 939/yr (A320neo median unpublished): below; Brazil coverage thinner than US",
+    "identity": "PR-YSE, Azul A320neo: site register (ANAC RAB) agrees; AZU on all 5,341 legs, Brazilian domestic (VCP/REC)",
+    "verdict": "pass"
+   }
+  },
+  "checked_at": "2026-12-22",
+  "evidence": "dryrun/spotcheck-detail-2026-11-29.json (per-day departures sum to every floor), dryrun/spotcheck-2026-11-29-routes/. selection frozen with its weekly dry-run; results run late, on 2026-12-22, during the exit audit (the selections were committed on time, so the sample could not be cherry-picked; the lateness is disclosed in the exit report)",
+  "findings": [
+   "VIE-AUH coverage 0.55-0.71 over the Gulf: route exemplars at this distance tier (floor 0.5) carry visible mid-route gaps; the plot label says so"
+  ],
+  "flightnums": {
+   "DL2325 ATL": {
+    "independent": "trip.com (2026-12-01 snapshot): DL2325 ATL->EWR dep 07:12 ET = 12:12 UTC; airportia ~6 days/week. Delta swaps A321/737-900 on the pair across dates",
+    "observed": "DAL2325 ATL->EWR on 46 of 46 legs, 12 UTC hour on 35, A321/A321neo on 44, 35 different aircraft",
+    "verdict": "pass"
+   },
+   "UA1418 DEN": {
+    "independent": "flightstats keeps an on-time page for UA1418 DEN-MIA; 10:15 Denver = 17:15 UTC in winter; trip.com history lists B38M. The number has since moved to PSP-MIA (American-style seasonal renumbering), consistent with our window being a past schedule period",
+    "observed": "UAL1418 DEN->MIA on 58 of 59 (one TPA divert-shaped leg), 17 UTC hour on 32, 737 MAX 8 on 56, 49 different aircraft",
+    "verdict": "pass"
+   },
+   "WN2852 PIT": {
+    "independent": "no reachable free source covers Oct-Dec 2026 for this number; snapshots from OTHER seasons show WN2852 on other pairs (Southwest renumbers every schedule period and reuses one number on unconnected pairs within a day, which is why the page keys on number + origin). Southwest does fly PIT-PHX nonstop",
+    "observed": "SWA2852 PIT->PHX on 22 of 22 legs with the landing observed, 14 UTC hour on 15, 737-800/MAX 8, 20 different aircraft",
+    "verdict": "pass (physical observation); season schedule source unavailable"
+   }
+  },
+  "routes": {
+   "CRL-ORK 2026S": {
+    "detail": "8 candidate tracks 973-985 km = 1.06-1.08x the 915 km great circle; coverage 1.00-1.00; flown on 8 distinct days 2026-09-05..2026-10-24; medoid 2026-09-09-4ca704-1788957180 sits 7 km mean from the others (max in set 11 km). Ryanair's own booking pages sell CRL-ORK (route launched 2024-03-31, 3x weekly per Cork Airport's release)",
+    "verdict": "pass"
+   },
+   "VIE-AUH 2026S": {
+    "detail": "8 candidate tracks 4497-4524 km = 1.06-1.07x the 4241 km great circle; coverage 0.55-0.71; flown on 8 distinct days 2026-10-10..2026-10-21; medoid 2026-10-18-89653b-1792313963 sits 63 km mean from the others (max in set 106 km). Etihad is the sole current nonstop (~14x weekly; Wizz Air Abu Dhabi flew it until its 2025 wind-down); candidate hexes sit in the UAE 896xxx block. The tracks detour through Turkiye-Jordan-Saudi, west of the great circle through Iraq: the conflict-zone detour, drawn from raw data",
+    "verdict": "pass"
+   }
+  },
+  "summary": "5/5 airframes pass (2 exact against FAA cycle reports), 3/3 flight numbers pass (one with the Southwest renumbering caveat), 2/2 routes pass."
+ },
  "routes": [
   [
    "CRL-ORK",

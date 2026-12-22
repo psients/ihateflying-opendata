@@ -21,7 +21,68 @@
    "LAS"
   ]
  ],
- "results": null,
+ "results": {
+  "airframes": {
+   "39e691": {
+    "floor": "1,568/yr peak against the US A220-300 median 1,187 (p75 1,275): above the US band, consistent with Air France's short intra-European sectors (CDG-FLR 1h20); not an overcount signal - per-day deps sum to the floor and max 6/day",
+    "identity": "F-HZUR, Air France A220-300 'Collioure' MSN 55198, delivered 2022-12-12: hexdb + airport-data + airhistory + ch-aviation agree; CDG-based European flying matches observed CDG-FLR/CDG-LHR",
+    "verdict": "pass"
+   },
+   "7800ab": {
+    "floor": "51 departures in 4 years: China coverage hole; seen only at SZX/PKX edges",
+    "identity": "B-1961, China Eastern 737-89P built 2014: hexdb; FR24/planemapper show it active on Chinese domestic and SE-Asia flying through 2026",
+    "verdict": "pass"
+   },
+   "800d8c": {
+    "floor": "271 (2024) then 34 (2025), last seen 2025-11-09: a stop, not an overcount",
+    "identity": "VT-IJF, IndiGo A320neo MSN 8978: hexdb + JetPhotos. Tail-level storage status around Nov 2025 unverified (status databases refuse robots), but the fleet-level story is documented: IndiGo's P&W GTF groundings, with sisters VT-IJD/VT-IJR/VT-IJT all recorded stored. A stop undercounts and can never inflate a floor",
+    "verdict": "pass; storage date unverified at tail level"
+   },
+   "a93007": {
+    "floor": "742 departures 2026-06-18..12-20 = 1,440/yr pace, regional CRJ700 feeder work; zero observations before June 2026 in a dataset back to Feb 2023 (storage return, see identity)",
+    "identity": "N691SK, SkyWest CRJ700 MSN 10265 built 2007: hexdb + planefinder + flycraft; active (scheduled ORD departure 2026-12-20 per planefinder). The 2023-2026 observation gap before 2026-06-18 is consistent with SkyWest's documented parked-CRJ700 pool but unverified for this tail",
+    "verdict": "pass; return-to-service date unverified at tail level"
+   },
+   "ab3d40": {
+    "floor": "1,083/yr pace against the US MAX 8 median 1,521: below; Allegiant's deliberately low utilization",
+    "identity": "N823NV, Allegiant 737 MAX 8-200 MSN 68020 (owner Sunrise Asset Management = Allegiant's leasing entity): hexdb + flycraft + planefinder; registration date 2025-07-14 - EXACTLY the observed first-seen day",
+    "verdict": "pass (exact dates)"
+   }
+  },
+  "checked_at": "2026-12-22",
+  "evidence": "dryrun/spotcheck-detail-2026-12-14.json, dryrun/spotcheck-2026-12-14-routes/. selection frozen with its weekly dry-run; results run late, on 2026-12-22, during the exit audit (the selections were committed on time, so the sample could not be cherry-picked; the lateness is disclosed in the exit report)",
+  "findings": [
+   "Two storage histories (VT-IJF, N691SK) could not be verified at the individual-tail level because planespotters/airfleets/FR24 block automated access; both match documented fleet-level events, and a parked plane can only ever lower a floor."
+  ],
+  "flightnums": {
+   "CX567 KIX": {
+    "independent": "trip.com/airpaz/planemapper: CX567 KIX->HKG daily, dep 09:25-09:52 JST = 00:25-00:52 UTC, A330-300 on most dates",
+    "observed": "CPA567 KIX->HKG on 57 of 57, 0-1 UTC hours on 55, A330-300 on 56 with one 777-300, 27 different aircraft",
+    "verdict": "pass"
+   },
+   "DL1451 PHX": {
+    "independent": "planemapper live page (2026-12-22): DL1451 PHX->SLC dep 19:53 MST = 02:53 UTC; flightera ~6x weekly. Current equipment listings show 737-800; the A220 we observed belongs to the earlier window (Delta rotates equipment between periods)",
+    "observed": "DAL1451 PHX->SLC on 24 of 24, 2-3 UTC hours on 22, A220-100 on 23, 20 different aircraft",
+    "verdict": "pass"
+   },
+   "UA1603 LAS": {
+    "independent": "flightstats/planefinder/aviability: UA1603 LAS->SFO daily, ~18:20 PT = 01:20 UTC summer, mixed 737-900/737-800/MAX across Jun-Aug 2026",
+    "observed": "UAL1603 LAS->SFO on 13 of 13, 0-1 UTC hours on 9, 737 MAX 9 / 737-800 mix, 12 different aircraft",
+    "verdict": "pass"
+   }
+  },
+  "routes": {
+   "CUN-KTW 2023W": {
+    "detail": "7 candidate tracks 9458-9555 km = 1.02-1.03x the 9281 km great circle; coverage 0.32-0.57; flown on 7 distinct days 2024-01-06..2024-03-16; medoid 2024-02-24-48ae06-1708737709 sits 456 km mean from the others (max in set 674 km). An established LOT Polish Airlines 787-8 winter charter for Rainbow Tours, running since 2021 (katowice-airport.com; 2022/23 and 2025/26 seasons explicitly confirmed, 2023-24 not named but the pattern is continuous); medoid hex 48ae06 sits in the Polish 48xxxx block, fitting LOT. The 456 km medoid spread and 0.32-0.57 coverage are the transatlantic receiver desert, said on the plot",
+    "verdict": "pass (charter route; LOT a scheduled carrier selling seats via the tour operator)"
+   },
+   "LHR-ARN 2023W": {
+    "detail": "8 candidate tracks 1524-1557 km = 1.04-1.06x the 1463 km great circle; coverage 1.00-1.00; flown on 8 distinct days 2024-03-19..2024-03-30; medoid 2024-03-21-4cafce-1711030757 sits 22 km mean from the others (max in set 58 km). BA and SAS both fly the nonstop (flightconnections)",
+    "verdict": "pass"
+   }
+  },
+  "summary": "5/5 airframes pass (N823NV exact-dates; two with tail-level storage caveats), 3/3 flight numbers pass, 2/2 routes pass."
+ },
  "routes": [
   [
    "LHR-ARN",

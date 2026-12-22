@@ -21,7 +21,69 @@
    "SEA"
   ]
  ],
- "results": null,
+ "results": {
+  "airframes": {
+   "06a2e2": {
+    "floor": "423/yr peak; 777 freighter on long sectors, no US-type comparison applies; only seen outside China/Gulf coverage holes",
+    "identity": "A7-BFU, Qatar Airways Cargo 777-F delivered 2019-11-24: airport-data.com Mode S page, FR24 and hexdb agree on hex 06A2E2; a FREIGHTER in the airframe floors - see findings",
+    "verdict": "pass"
+   },
+   "4aca78": {
+    "floor": "2,200 departures 2026 = 6.0/day on 20-40 minute Norwegian domestic sectors (BGO-SVG, OSL-SVG): high but consistent with a short-haul shuttle; 2 sus-trace days flagged across the whole window (flag-only, not excluded from the floor)",
+    "identity": "SE-RSX, Embraer 195LR operated by SAS Link ('Oden Viking'): hexdb + JetPhotos (SVG, May 2026); Planefinder registration date and AirHistory delivery both 2025-03-21 - EXACTLY the observed first-seen day",
+    "verdict": "pass (exact dates)"
+   },
+   "780f40": {
+    "floor": "49/yr peak: adsb.lol has almost no receivers in China; seen only at ICN/SZX coverage edges (same finding as round 11-09)",
+    "identity": "B-8396, China Eastern A321-211 built 2016: hexdb (one ADS-B db lineage, counted once) with the reg-operator side corroborated by FR24 and planemapper",
+    "verdict": "pass"
+   },
+   "a12735": {
+    "floor": "FAA exact: lifetime 1,809 cycles at 2025-08-02; floor to that date 1,547 (86% observed); floor below exact",
+    "identity": "N17339, United 737 MAX 8 serial 67601: FAA registry fetched directly - Mode S A12735, certificate issued 2024-04-12; first seen 2024-03-21 fits the pre-delivery window",
+    "verdict": "pass (exact)"
+   },
+   "e49c01": {
+    "floor": "1,028/yr peak against the US A321neo median 939 (p25-p75 750-1,060): inside the interquartile band; short GRU domestic sectors",
+    "identity": "PS-LBC, LATAM Brasil A321neo MSN 11575: site register agrees; hexdb + AirHistory corroborate; sister PS-LBB (LATAM's first A321neo) delivered 2023-09-30 and PS-LBC awaited engines late 2023 (Aviacionline), so first seen 2023-12-01 is plausible, not pinned to the day",
+    "verdict": "pass"
+   }
+  },
+  "checked_at": "2026-12-22",
+  "evidence": "dryrun/spotcheck-detail-2026-12-06.json, dryrun/spotcheck-2026-12-06-routes/. selection frozen with its weekly dry-run; results run late, on 2026-12-22, during the exit audit (the selections were committed on time, so the sample could not be cherry-picked; the lateness is disclosed in the exit report)",
+  "findings": [
+   "Freighters feed airframe floors: A7-BFU is a Qatar Airways CARGO 777-F counted under the QTR allowlist entry. Same class as round 11-09's Amazon/Sun Country finding; B2 site integration must pass airframes through the registry cargo gates before any 'aircraft you might board' claim.",
+   "Charter-only route exemplars: PIT-MEM 2025W cleared the 5-observed-days gate on charters and repositioning by scheduled passenger carriers (medoid = a Delta Connection CRJ900 charter). The exemplar is honest as 'how this pair is flown' but there is NO bookable service; B2 must corroborate a route-season against schedule or flight-number data (or label it) before a route page implies bookability."
+  ],
+  "flightnums": {
+   "AA3169 FLL": {
+    "independent": "American reuses the number across seasons (today it flies MIA-KIN); American flies FLL-ORD today under other numbers; no free source reached back to the observed season",
+    "observed": "AAL3169 FLL->ORD on 10 of 10 legs, 11 UTC hour on 9, 737-800 on 9, 10 different aircraft",
+    "verdict": "pass (physical observation); season schedule source unavailable"
+   },
+   "NH814 HKG": {
+    "independent": "FlightAware public page: ANA814 HKG->HND scheduled gate departure 16:15 UTC (00:15+1 local overnight) every day 2026-12-10..23, B788 with one B789 day",
+    "observed": "ANA814 HKG->HND on 60 of 60, 16 UTC hour on 51, 787-8 on 59 with one 787-9 - matches to the minute and the one-day type swap",
+    "verdict": "pass (exact)"
+   },
+   "WN3761 SEA": {
+    "independent": "a flight.info departure listing shows WN3761 Seattle->Phoenix; Southwest flies SEA-PHX ~3x daily; same Southwest renumbering caveat as WN2852",
+    "observed": "SWA3761 SEA->PHX on 7 of 7, 18 UTC hour on 7, 737-800 core, 6 different aircraft",
+    "verdict": "pass"
+   }
+  },
+  "routes": {
+   "LGA-JAX 2022W": {
+    "detail": "8 candidate tracks 1382-1438 km = 1.03-1.07x the 1343 km great circle; coverage 0.84-1.00; flown on 8 distinct days 2023-03-13..2023-03-25; medoid 2023-03-17-a7a59f-1679018540 sits 9 km mean from the others (max in set 16 km). Delta (~2x daily) and American (since 2015) both fly the nonstop; candidates fall in Mar 2023 = the 2022W IATA season, label correct",
+    "verdict": "pass"
+   },
+   "PIT-MEM 2025W": {
+    "detail": "3 candidate tracks 1125-1133 km = 1.07-1.08x the 1049 km great circle; coverage 1.00-1.00; flown on 3 distinct days 2025-12-05..2026-01-28; medoid 2025-12-05-a15795-1764949606 sits 8 km mean from the others (max in set 15 km). No scheduled passenger nonstop exists in winter 2025-26 (airportoverview: connections only; Delta dropped MEM nonstops in 2014). The medoid leg, recovered from the raw corpus: N186GJ, a Delta Connection CRJ900, flew EDV5556 PIT->MEM on 2025-12-05 after a normal scheduled day CLE-LGA-SYR-LGA-PIT - a sports-charter pattern. The track is genuine and correctly measured; the route-season has no bookable service - see findings",
+    "verdict": "pass (track genuine); charter-only route-season - finding"
+   }
+  },
+  "summary": "5/5 airframes pass (1 exact via FAA registry, 1 exact-dates), 3/3 flight numbers pass (NH814 to the minute; AA3169/WN3761 with the renumbering caveat), 2/2 routes pass with the charter-only finding on PIT-MEM."
+ },
  "routes": [
   [
    "LGA-JAX",
