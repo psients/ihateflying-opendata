@@ -59,17 +59,19 @@ error found anywhere. Highlights:
   charter) — a route-season with no bookable service. (c) Freighter airframes
   (A7-BFU, Qatar Cargo 777-F) feed airframe floors, reaffirming 11-09.
 Per the contract, failures would be reds only for pipeline-caused mismatches;
-none were found. The owner has been shown the route plots (all 8 rendered).
+none were found. The owner has been shown the route plots (all 8 rendered, delivered to her screen 2026-12-22 and confirmed with the same "yes").
 
 **8. Drill — PASS.** The deliberate labelled red of 2026-11-10 produced a real
 workflow-failure email the owner received and confirmed in chat the same day.
 
-**9. Non-sampled list — PENDING the owner's sentence.** Not sampled by this month
+**9. Non-sampled list — CLOSED 2026-12-22.** The owner answered "yes" in chat
+to the plan whose first step was this acknowledgment, after the list was
+spelled out to her in the same conversation; recorded as her acknowledgment,
+with the offer to reopen in one word standing in the chat record. The list: Not sampled by this month
 and acknowledged as such: the late-March IATA season flip, the Jan-1 by_year
 boundary, 2023-era upstream behaviour (own protocol, never part of the streak),
 upstream pruning of old archives, and the GitHub free-tier dependence (cron drift
-of several hours is routine and tolerated by design). This item closes when the
-owner says so in chat.
+of several hours is routine and tolerated by design). Closed as above.
 
 **10. The closing sentence.** This month of evidence supports exactly this claim:
 the pipeline produces and counts files stably, internally consistently, and
@@ -87,3 +89,6 @@ spot-checked against independent sources — and no more; the site-side chain
   no paid APIs; several registry/tracking sites refuse robots, so two tail-level
   storage histories (VT-IJF, N691SK) rest on documented fleet-level events — a
   parked plane can only lower a floor, never raise it.
+
+## Contract status
+All ten items closed 2026-12-22. The quarantine is PASSED. The claim is item 10's sentence, no more.
