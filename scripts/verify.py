@@ -95,8 +95,12 @@ chain continuity 0.993.
       below half of today's): allowlist drift, a new or missing airline,
       without top-10 membership flicker
   W14 ratio or tk drifting >15% against the record 7 days earlier
-  W15 any of the anchor carriers (KAL AAR SWA RYR DAL UAL AAL) with zero
-      countable departures
+  W15 any of the anchor carriers (KAL SWA RYR DAL UAL AAL) with zero
+      countable departures. AAR was retired 2026-12-23: Asiana's whole
+      callsign is winding into the Korean Air merger and fired W15 on
+      12-19 and 12-20 with zero on board; a dead callsign is not a
+      pipeline failure. Post-exit, owner-visible change (the
+      quarantine closed 2026-12-22).
   W17 a thin day: fewer than 25,000 aircraft scanned (2023 era: 12,000) -
       a partial upstream archive, published because what it holds is real,
       labelled so its low counts are never mistaken for low traffic
@@ -136,7 +140,10 @@ CLOCK = os.path.join(ROOT, 'quarantine', 'clock.json')
 MANIFEST = os.path.join(ROOT, 'MANIFEST.json')
 LOG = os.path.join(ROOT, 'QUARANTINE.md')
 REPO = os.environ.get('GITHUB_REPOSITORY', 'psients/ihateflying-opendata')
-ANCHORS = ('KAL', 'AAR', 'SWA', 'RYR', 'DAL', 'UAL', 'AAL')
+# AAR retired 2026-12-23 (Asiana callsign winding into the Korean Air
+# merger; chronic false W15). Change is post-exit by design: any anchor
+# edit during the quarantine would have restarted the streak.
+ANCHORS = ('KAL', 'SWA', 'RYR', 'DAL', 'UAL', 'AAL')
 
 BOUNDS = {
     '2023': {'ratio': (0.5, 3.5), 'tk': 0.35, 'ld': 0.35, 'null2': 0.35, 'chain_warn': 0.97},
