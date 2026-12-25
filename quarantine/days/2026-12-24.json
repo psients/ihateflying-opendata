@@ -1,0 +1,22 @@
+{
+ "day": "2026-12-24",
+ "explanation": null,
+ "extractor_v": 5,
+ "mode": "daily",
+ "problems": [],
+ "stats": {
+  "chain": 0.993,
+  "deps": 51260,
+  "deps_legs": 0.66,
+  "ld": 0.67,
+  "legs": 77535,
+  "ratio": 1.86,
+  "sus": 0.007,
+  "tk": 0.67
+ },
+ "verdict": "clean",
+ "verified_at": "2026-12-25T12:24:55+00:00",
+ "warnings": [
+  "W14 ratio 1.86 vs 1.24 a week earlier"
+ ]
+}
