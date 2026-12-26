@@ -1,0 +1,24 @@
+{
+ "day": "2026-12-25",
+ "explanation": null,
+ "extractor_v": 5,
+ "mode": "daily",
+ "problems": [],
+ "stats": {
+  "chain": 0.99,
+  "deps": 45240,
+  "deps_legs": 0.65,
+  "ld": 0.64,
+  "legs": 69920,
+  "ratio": 2.03,
+  "sus": 0.01,
+  "tk": 0.65
+ },
+ "verdict": "clean",
+ "verified_at": "2026-12-26T11:48:33+00:00",
+ "warnings": [
+  "W15 anchor carriers with zero departures: ['RYR']",
+  "W12 prefix volume collapse: ['RYR', 'EZY']",
+  "W14 ratio 2.03 vs 1.02 a week earlier"
+ ]
+}
