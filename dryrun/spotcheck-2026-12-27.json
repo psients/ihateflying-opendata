@@ -1,0 +1,36 @@
+{
+ "airframes": [
+  "4caa60",
+  "ab77ac",
+  "400a5b",
+  "a317ba",
+  "a7da9c"
+ ],
+ "date": "2026-12-27",
+ "flightnums": [
+  [
+   "AS1320",
+   "PDX"
+  ],
+  [
+   "AA2100",
+   "BNA"
+  ],
+  [
+   "DL2871",
+   "MSP"
+  ]
+ ],
+ "results": null,
+ "routes": [
+  [
+   "TRS-STN",
+   "2024S"
+  ],
+  [
+   "YYC-SEA",
+   "2025W"
+  ]
+ ],
+ "seed": "bb6ae037f2716b3b"
+}
