@@ -24,6 +24,7 @@ Exit needs 30, with every RED explained.
 
 | day | mode | verdict | legs | tk | sus | deps | problems | warnings | explanation |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-31 | daily | SKIPPED |  |  |  |  | - | - | adsb.lol has no archive for this day |
 | 2026-12-30 | daily | clean | 82103 | 0.68 | 0.009 | 55191 | - | - | - |
 | 2026-12-29 | daily | clean | 81241 | 0.68 | 0.007 | 55188 | - | W13 new large excluded prefixes: ['UPS'] | - |
 | 2026-12-28 | daily | clean | 82889 | 0.68 | 0.01 | 56162 | - | - | - |

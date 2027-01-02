@@ -1,0 +1,11 @@
+{
+ "day": "2026-12-31",
+ "explanation": "adsb.lol has no archive for this day",
+ "extractor_v": null,
+ "mode": "daily",
+ "problems": [],
+ "stats": {},
+ "verdict": "SKIPPED",
+ "verified_at": "2027-01-02T12:22:13+00:00",
+ "warnings": []
+}
